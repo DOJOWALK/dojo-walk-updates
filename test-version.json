@@ -1,0 +1,9 @@
+{
+  "versionName": "1.0.4",
+  "versionCode": 5,
+  "apkUrl": "https://github.com/DOJOWALK/dojo-walk-updates/releases/download/test-v1.0.4-run171/Dojo-Walk-Manage.apk",
+  "apkSizeBytes": 104803025,
+  "sha256": "1ad36eb2bed4e3fd6c0f7b43cb377a73bbe48de6c3189963fec439d65cf47cbc",
+  "releaseNotes": "TEST UPDATE ONLY — DOJO WALK ADMIN improvements and bug fixes.",
+  "forceUpdate": false
+}
