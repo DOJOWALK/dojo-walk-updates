@@ -1,24 +1,27 @@
-# Dojo Walk Manage — App Updates
+# DOJO WALK Manage — App Updates
 
-This public repository contains update metadata and downloadable Android APK releases only.
+This public repository hosts only Android app update metadata and downloadable APK releases. The Flutter application source and signing credentials remain in the private app repository.
 
 ## Update metadata
 
-The app will read:
+The installed app reads:
 
 `https://raw.githubusercontent.com/DOJOWALK/dojo-walk-updates/main/version.json`
 
-We will add `version.json` after confirming the installed app's current version and Android package/signing details. Do not add placeholder APK URLs or hashes.
+The current metadata file is the installed baseline (`1.0.1`, version code `2`). When the private app repository publishes a tagged release, its GitHub Actions workflow updates this file with the new version name/code, APK URL, APK size, SHA-256 digest, release notes, and force-update flag.
 
-## Releases
+## APK releases
 
-Each published version will be attached to a GitHub Release, for example:
+Each APK is attached to a GitHub Release, for example:
 
-- Release tag: `v1.0.1`
+- Release tag: `v1.0.2`
 - APK asset: `Dojo-Walk-Manage.apk`
+
+Do not commit APK binaries directly to this repository.
 
 ## Security
 
 - Never upload Flutter source code, keystore files, passwords, API keys, or GitHub tokens here.
-- APK authenticity will be checked in the app using the expected signing-certificate fingerprint.
-- APK SHA-256 will be used to detect download corruption.
+- The app verifies the APK SHA-256 digest from `version.json` before installation.
+- Android also checks that the APK package name and signing certificate match the installed app before opening the system installer.
+- Android installation remains user-confirmed; this update mechanism does not silently install APKs.
