@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "",
-  "apkSizeBytes": 0,
-  "sha256": "",
-  "releaseNotes": "Current installed baseline. A newer APK will be published in the next release.",
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/DOJOWALK/dojo-walk-updates/releases/download/v1.0.2/Dojo-Walk-Manage.apk",
+  "apkSizeBytes": 104784977,
+  "sha256": "2c7a0f6874ae610d3c1c6d7dc8a52ed43d70f73566eedf2451a3b40fbde4b86e",
+  "releaseNotes": "DOJO WALK app update. See the GitHub release notes for details.",
   "forceUpdate": false
 }
