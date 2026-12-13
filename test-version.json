@@ -1,21 +1,21 @@
 {
-  "versionName": "1.0.8",
-  "versionCode": 9,
+  "versionName": "1.0.9",
+  "versionCode": 10,
   "apkVariants": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/DOJOWALK/dojo-walk-updates/releases/download/test-v1.0.8-run178/Dojo-Walk-Manage-arm64-v8a.apk",
-      "apkSizeBytes": 38002579,
-      "sha256": "1cd9b00d2e6e7dce2bc8d85ccd01af84f999bf6a226c01952a8e5c39190d65a7"
+      "apkUrl": "https://github.com/DOJOWALK/dojo-walk-updates/releases/download/test-v1.0.9-run179/Dojo-Walk-Manage-arm64-v8a.apk",
+      "apkSizeBytes": 38068115,
+      "sha256": "d7501c4bb74750c5964be6c4ebd0aeb30a8427129bdf2cb85302ef7e8dd0a42a"
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/DOJOWALK/dojo-walk-updates/releases/download/test-v1.0.8-run178/Dojo-Walk-Manage-armeabi-v7a.apk",
-      "apkSizeBytes": 32656001,
-      "sha256": "cf907dfb11213ea32a4c72beb4fa4d7e9c4504e7a57c18074de9fe5388b945e2"
+      "apkUrl": "https://github.com/DOJOWALK/dojo-walk-updates/releases/download/test-v1.0.9-run179/Dojo-Walk-Manage-armeabi-v7a.apk",
+      "apkSizeBytes": 32672381,
+      "sha256": "9190988d9c69ec3efea7a099285ca547b31b6260699a707ae575a512d50bf3aa"
     },
     "x86_64": {
-      "apkUrl": "https://github.com/DOJOWALK/dojo-walk-updates/releases/download/test-v1.0.8-run178/Dojo-Walk-Manage-x86_64.apk",
-      "apkSizeBytes": 39616700,
-      "sha256": "62fdfb011ad097371931ea9ec824a15f75d503b29ae93e53779c08a382f63dc2"
+      "apkUrl": "https://github.com/DOJOWALK/dojo-walk-updates/releases/download/test-v1.0.9-run179/Dojo-Walk-Manage-x86_64.apk",
+      "apkSizeBytes": 39682236,
+      "sha256": "307a8bf3f180c91e5065389664f93927db502b1d4d9870bb8695c35fadbe052d"
     }
   },
   "releaseNotes": "TEST UPDATE ONLY — DOJO WALK ADMIN improvements and bug fixes.",
